@@ -1,0 +1,6 @@
+{
+  "name": "PowerCodes Scanner",
+  "description": "Scan IPs, domains, and subnets for CDN, Ping latency, and TCP port connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
